@@ -1,0 +1,180 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% load static %}
+<section class="hero-section text-center mt-5 banner-image">
+    <div class="container" >
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+            	<br>
+            	<br><br><br><br>
+                
+                 <div>
+                   
+        </div>
+            	
+                <h1 class="display-4 fw-bold fs-1 mb-4 text-white">
+                    Create Your Own Account
+                </h1>
+                <p class="lead mb-5 text-white">
+                    create a account in our bank bank prodives loans check cibel Scores monthly bank statments more security yours money
+                </p>
+                 {% if user.is_authenticated %}
+                <div class="d-flex gap-3 justify-content-center flex-wrap">
+                    <a href="{% url 'registration' %}" class="btn btn-primary btn-lg px-4">
+                        <i class="fas fa-search me-2"></i>Dashboard
+                    </a>
+                    <a href="{% url 'logout' %}" class="btn btn-danger btn-lg px-4">
+                        <i class="fas fa-user-plus me-2"></i>Logout
+                    </a>
+                </div>
+                {%else%}
+                <div class="d-flex gap-3 justify-content-center flex-wrap">
+                    <a href="{% url 'registration' %}" class="btn btn-primary btn-lg px-4">
+                        <i class="fas fa-search me-2"></i>Register
+                    </a>
+                    <a href="{% url 'login' %}" class="btn btn-dark btn-lg px-4">
+                        <i class="fas fa-user-plus me-2"></i>Login
+                    </a>
+                </div>
+                {%endif%}
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="py-5">
+    <div class="container">
+        <div class="row text-center g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="mb-3">
+                    <img height="110px" width="160px" src="{% static 'images/interest.avif' %}" class="img px-3">
+                </div>
+                
+                
+                <p class="text-muted">Interates , Rates & Charges</p>
+            </div>
+            
+            <div class="col-lg-3 col-md-6">
+                <div class="mb-3">
+                  <img height="110px" width="120px" src="../static/images/loans.webp" class="img me-0">
+                </div>
+                
+                <p class="text-muted">Digital Transactions</p>
+            </div>
+            
+            <div class="col-lg-3 col-md-6">
+                <div class="mb-3">
+                    <img height="110px" width="120px" src="{% static '..images/lockers.png' %}" class="img px-3">
+                </div>
+                
+                <p class="text-muted">Apply Security Locker online</p>
+            </div>
+            
+            <div class="col-lg-3 col-md-6">
+                <div class="mb-3">
+                    <img height="110px" width="160px" src="{% static 'images/transactions.png' %}" class="img px-3">
+                </div>
+                
+                <p class="text-muted">Online transaction debit credit Card's </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="px-5">
+    <div class="container">
+        <div class="row text-center g-1">
+            <div class="col-lg-3 col-md-6">
+                
+
+                    <img height="80px" width="120px" src="{% static 'images/accounts.png' %}" class="img px-3">
+                    <h3 class="fw-bold text-primary">Accounts+</h3>
+               
+                
+            </div>
+            
+            <div class="col-lg-8 col-md-6">
+                <p class="text-dark">Bank of Meetra offers differents type of accounts to user and meet your finaniacal goal and secure your futures.Choose from our wise range of deposites specifically designed to keep your unique requiments in mind ATM and debit card mobile banking,internet,banking,etc. to make your banking experience smooth and save time & money these bank helps custeomer without actually walking into the Branch </p>
+            </div>
+            
+           
+            
+            
+    </div>
+</section>
+
+
+<section class="py-5">
+    <div class="container">
+        <div class="row text-center mb-5">
+            <div class="col-lg-12">
+                <h2 class="fw-bold mb-3">Loans & Charges</h2>
+                <p class="lead text-muted">check out our competituve rates & services charges for different Loans</p>
+            </div>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 text-center p-4">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <img height="80px" width="120px" src="{% static 'images\home_loan.avif' %}" class="img px-3">
+                        </div>
+                        <h5 class="card-title fw-bold">MNB Home Loan</h5>
+                         <h5 class="text-align-center fw-bold text-primary">18.7%</h5>
+                        <p class="card-text text-muted">
+                            Faster approval Maximum saving &  home loan lowest rates from MNB
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 text-center p-4">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <img height="80px" width="120px" src="{% static 'images/edu.png' %}" class="img px-3">
+                        </div>
+                        <h5 class="card-title fw-bold">MNB Eductional Loans</h5>
+                        <h5 class="text-align-center fw-bold text-primary">5.7%</h5>
+                        <p class="card-text text-muted">
+                            simple interest is typically charged during periods loans extendsd 15 years
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 text-center p-4">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <img height="80px" width="120px" src="{% static 'images/loans.webp' %}" class="img px-3">
+                        </div>
+                        <h5 class="card-loans fw-bold">personal Loans</h5>
+                        <h5 class="text-align-center fw-bold text-primary">12.7%</h5>
+                        <p class="card-text text-muted">
+                            Personal loans is secured credit providesbased on critetia like employees                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="card h-100 text-center p-4">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <img height="80px" width="120px" src="{% static 'images/carloan.png' %}" class="img px-3">
+                        </div>
+                        <h5 class="card-title fw-bold">car Loans</h5>
+                        <h5 class="text-align-center fw-bold text-primary">15.7%</h5>
+                        <p class="card-text text-muted">
+                            car loans is secured credit provides based on critetia like employees                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+{% endblock content %}

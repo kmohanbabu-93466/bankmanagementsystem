@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content%}
+{% load static%}
+<br>
+<br>
+<br>
+<br>
+
+ {% for k in account %}
+            <strong>account_number :</strong> {{ k.account_number }}<br>
+            <strong>k.accounter_name:</strong> {{ k.accounter_name }}<br>
+            <strong>IFSC:</strong> {{ k.ifsc_code }}
+            {% endfor %}
+{% endblock content%}

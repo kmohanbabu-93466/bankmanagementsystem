@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block content%}
+{% load static%}
+<br>
+<br>
+<br>
+<div class="p-5 d-flex gap-4 ps-5 lh-4 border-1" >
+{% for i in ts %}
+
+<table style="height:100px; width:900px; margin-left:190px;">
+   
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>accounter_name</th>
+        <th>Amount</th>
+
+    </tr>
+   
+    <tr class="lh-4 border">
+        <td>{{i.id}}</td>
+        <td>{{i.transaction_name}}</td>
+         
+          <td>{{i.accounter_name}}</td>
+          <td>{{i.transaction_amount}}</td>
+    </tr>
+</table>
+
+<span></span>
+</div>
+
+
+
+{% endfor %}
+
+{% endblock content%}
